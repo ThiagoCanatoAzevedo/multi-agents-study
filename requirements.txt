@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+neo4j
+asyncpg
+python-dotenv
+openai
+llama-index
